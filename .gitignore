@@ -1,0 +1,8 @@
+corpus/
+venv/
+__pycache__/
+answers.jsonl
+trace.jsonl
+questions_practice.jsonl
+questions_practice11.jsonl
+questions_practice12.jsonl

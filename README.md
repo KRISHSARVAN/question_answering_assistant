@@ -10,7 +10,7 @@ pip install -r requirements.txt
 # Ensure your chosen Ollama model is pulled first, e.g.:
 # ollama pull gemma3:4b
 $env:LLM_BASE_URL = "http://localhost:11434"
-$env:LLM_MODEL = "gemma3:4b"
+$env:LLM_MODEL = "gemma3:4b"   # e.g., "gemma3:4b", "gemma3:1b", or "llama3:latest"
 
 python run.py --corpus ./corpus --questions ./questions_practice.jsonl --out ./answers.jsonl --trace ./trace.jsonl
 ```
